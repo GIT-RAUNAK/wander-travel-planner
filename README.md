@@ -116,7 +116,7 @@ The long-term vision is to evolve WANDER into a full-stack travel platform featu
 
 WANDER is being developed as an iterative frontend-to-full-stack project using modern web development practices.
 
-**Repository:** [wander-travel-planner](https://github.com/YOUR_USERNAME/wander-travel-planner)
+**Repository:** [wander-travel-planner](https://github.com/GIT-RAUNAK/wander-travel-planner.git)
 
 ---
 
