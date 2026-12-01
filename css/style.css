@@ -1,0 +1,22 @@
+/* 1. CSS RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* 2. CSS VARIABLES - WANDER BRAND COLORS */
+:root {
+    --color-navy: #07111f;
+    --color-gold: #d4af37;
+    --color-white: #ffffff;
+    --color-muted: #b8c0cc;
+
+}
+
+/* 3. BODY DEFAULT STYLING */
+
+body {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 400;
+}
