@@ -30,4 +30,60 @@ body {
     background-position: center;
     background-repeat: no-repeat;
     background-size: cover;
+    display: flex;
+    align-items: flex-start;
+    padding-left: 4vw;
+    padding-top: 22vh;
+    flex-direction: column;
+}
+
+/* 7. MODULE 03 - HERO TEXT CONTENT */
+
+#hero-content h1 {
+    font-size: 60px;
+    font-weight: 300;
+    color: var(--color-white);
+    line-height: 65px;
+}
+
+.highlight-gold {
+    color: var(--color-gold);
+}
+
+.divider {
+    width: 55px;
+    height: 2px;
+    background-color: var(--color-muted);
+    margin-top: 18px;
+    margin-bottom: 22px;
+}
+
+#hero-content p {
+    max-width: 380px;
+    font-size: 20px;
+    color: var(--color-muted);
+}
+
+/* 8. MODULE 04 - PLAN YOUR TRIP CTA */
+
+#hero-cta{
+    padding-top: 20px;
+}
+
+.cta{
+    display: flex;
+    align-items: center;
+}
+
+.cta-arrow{
+    width: 60px;
+    filter: brightness(4) saturate(100%) invert(68%) sepia(55%) saturate(550%) hue-rotate(3deg) brightness(65%);
+}
+
+.cta-text{
+    color: var(--color-white);
+    font-weight: 300;
+    font-size: 15px;
+    padding-left: 12px;
+    letter-spacing: 3px;
 }
