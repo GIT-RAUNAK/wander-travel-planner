@@ -87,3 +87,44 @@ body {
     padding-left: 12px;
     letter-spacing: 3px;
 }
+
+#header {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+}
+
+#navbar {
+    /* background-color: #d4af37; */
+
+    padding-left: 10px;
+    padding-right: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.logo-img {
+    /* background-image: url("assets/icons/WanderLogo.png"); */
+    height: auto;
+    width: 280px;
+    object-fit: contain;
+}
+
+.navigation-links-container {
+    /* background-color: bisque; */
+    width: 45%;
+
+    display: flex;
+    justify-content: space-between;
+}
+
+.home-button, .explore-button, .tripplanner-button, .mytrips-button, .contacts-button {
+    color: var(--color-muted);
+    letter-spacing: 1px;
+    font-size:17pxpx;
+}
