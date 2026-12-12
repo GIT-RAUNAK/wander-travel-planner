@@ -93,13 +93,35 @@ Every completed module is reviewed before development moves forward.
 
 ## 📌 Project Status
 
-**Current Phase:** Phase 0 — Project Foundation & Setup
+**Current Phase:** Phase 1 — Homepage Development
 
-**Status:** Completed
+**Status:** In Progress 🚧
 
-The initial development environment, local project structure, Git repository and public GitHub repository have been established.
+### Phase 0 — Project Foundation & Setup
 
-Frontend implementation is the next stage of development.
+**Status:** Completed ✅
+
+- Initial development environment established.
+- Local project structure created.
+- Git repository initialized and configured.
+- Public GitHub repository created.
+- Collaborative Git workflow established for both developers.
+
+### Phase 1 — Homepage Development
+
+**Status:** In Progress 🚧
+
+**Completed Work:**
+
+- Desktop hero background and visual scene implemented.
+- Main hero heading added: "Explore beyond borders."
+- Supporting description implemented.
+- Typography and WANDER brand colors styled.
+- Decorative divider added.
+- "Plan Your Trip" CTA designed and styled.
+- Circular arrow icon integrated with CSS filter effects.
+- Desktop hero layout and alignment completed.
+- HTML and CSS changes committed and pushed to GitHub.
 
 ## 🔮 Future Scope
 
