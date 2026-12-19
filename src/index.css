@@ -1,0 +1,35 @@
+
+/* GOOGLE FONT */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* GLOBAL RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* WANDER BRAND COLORS */
+:root {
+    --color-navy: #07111f;
+    --color-gold: #d4af37;
+    --color-white: #ffffff;
+    --color-muted: #b8c0cc;
+}
+
+/* BODY */
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 400;
+    background-color: var(--color-navy);
+    color: var(--color-white);
+}
+
+/* REMOVE DEFAULT LINK STYLING */
+a {
+    text-decoration: none;
+}
