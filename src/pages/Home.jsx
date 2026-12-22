@@ -4,7 +4,7 @@ import Hero from "../componentsJSX/Hero";
 const Home = () => {
   return (
     <>
-      <Header />
+      <Header variant='home'/>
       <Hero />
     </>
   );

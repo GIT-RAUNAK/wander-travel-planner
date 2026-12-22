@@ -1,8 +1,8 @@
 import "../componentsCSS/Header.css"
 
-const Header = () => {
+const Header = ({variant}) => {
     return (
-        <header id="header">
+        <header id="header" className={`${variant}-header`}>
             <nav id="navbar">
 
                 <div className="logo"></div>
