@@ -26,6 +26,10 @@
     overflow: hidden;
 }
 
+#header.home-header .home-button {
+    color: var(--color-gold);
+}
+
 .navigation-links-container {
     width: 45%;
     height: 100%;
