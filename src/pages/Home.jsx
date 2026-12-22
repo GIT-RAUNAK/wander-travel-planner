@@ -1,5 +1,5 @@
-import Header from "../components/Header";
-import Hero from "../components/Hero";
+import Header from "../componentsJSX/Header";
+import Hero from "../componentsJSX/Hero";
 
 const Home = () => {
   return (

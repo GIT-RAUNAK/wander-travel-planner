@@ -1,4 +1,4 @@
-import "./Hero.css";
+import "../componentsCSS/Hero.css";
 
 const Hero = () => {
     return (

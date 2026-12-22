@@ -1,4 +1,4 @@
-import "./Header.css";
+import "../componentsCSS/Header.css"
 
 const Header = () => {
     return (
