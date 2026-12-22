@@ -1,6 +1,3 @@
-
-/* MODULE 02 - HERO BACKGROUND */
-
 .hero {
     height: 100vh;
     min-height: 650px;
@@ -21,8 +18,6 @@
     padding-top: 22vh;
     flex-direction: column;
 }
-
-/* MODULE 03 - HERO TEXT CONTENT */
 
 #hero-content h1 {
     font-size: 60px;
@@ -48,8 +43,6 @@
     font-size: 20px;
     color: var(--color-muted);
 }
-
-/* MODULE 04 - PLAN YOUR TRIP CTA */
 
 #hero-cta {
     padding-top: 20px;

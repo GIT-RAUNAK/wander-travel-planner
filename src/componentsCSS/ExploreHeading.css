@@ -1,0 +1,36 @@
+.heading-subtitle {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+
+    padding-top: 190px;
+    padding-left: 20px;
+    padding-right: 20px;
+}
+
+.heading {
+    color: var(--color-white);
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 64px;
+    font-weight: 400;
+    letter-spacing: 1px;
+    line-height: 1.2;
+    margin-bottom: 12px;
+}
+
+.heading-col {
+    color: var(--color-gold);
+}
+
+.subtitle {
+    color: rgba(255, 255, 255, 0.85);
+    font-family: 'Poppins', sans-serif;
+    font-size: 19px;
+    font-weight: 400;
+    letter-spacing: 0.3px;
+    line-height: 1.6;
+    margin: 0;
+}
