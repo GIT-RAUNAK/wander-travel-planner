@@ -6,7 +6,7 @@
     justify-content: center;
     text-align: center;
 
-    padding-top: 190px;
+    padding-top: clamp(104px, 13.5vh, 142px);
     padding-left: 20px;
     padding-right: 20px;
 }
@@ -14,11 +14,12 @@
 .heading {
     color: var(--color-white);
     font-family: Georgia, 'Times New Roman', serif;
-    font-size: 64px;
+    font-size: clamp(42px, 4.5vw, 64px);
     font-weight: 400;
     letter-spacing: 1px;
-    line-height: 1.2;
-    margin-bottom: 12px;
+    line-height: 1.18;
+    margin-bottom: 10px;
+    text-shadow: 0 4px 24px rgba(0, 0, 0, 0.35);
 }
 
 .heading-col {

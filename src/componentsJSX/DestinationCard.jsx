@@ -2,13 +2,14 @@
 import { SlLocationPin } from "react-icons/sl";
 import "../componentsCSS/DestinationCard.css";
 
-const DestinationCard = ({ destination, isActive, onClick }) => {
+const DestinationCard = ({ destination, isActive, href, onClick }) => {
 
-    const { name, country, region, image } = destination;
+    const { id, name, country, region, image } = destination;
+    const targetHref = href ?? `/destinations/${id}`;
 
     return (
-        <button
-            type="button"
+        <a
+            href={targetHref}
             className={`destination-card ${isActive ? "is-active" : ""}`}
             onClick={onClick}
             aria-label={`Explore ${name}, ${country}`}
@@ -37,12 +38,12 @@ const DestinationCard = ({ destination, isActive, onClick }) => {
                 </div>
 
                 <span className="destination-card-location">
-                    {region}, {country}
+                    {country} · {region}
                 </span>
 
             </div>
 
-        </button>
+        </a>
     );
 };
 
