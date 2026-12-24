@@ -37,7 +37,7 @@ const DestinationCard = ({ destination, isActive, onClick }) => {
                 </div>
 
                 <span className="destination-card-location">
-                    {region} , {country}
+                    {region}, {country}
                 </span>
 
             </div>

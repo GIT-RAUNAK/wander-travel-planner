@@ -12,7 +12,9 @@ const Explore = () => {
         <Header variant='explore'/>
         <ExploreHeading />
         <ExploreSearch />
-        <DestinationCard destination={destinations[45]} isActive={false} onClick={()=>{console.log("Paris card clicked")}}/>
+        <div style={{ marginTop: "32px" }}>
+          <DestinationCard destination={destinations[4]} isActive={false} onClick={()=>{console.log("Queenstown card clicked")}}/>
+        </div>
     </div>
   )
 }

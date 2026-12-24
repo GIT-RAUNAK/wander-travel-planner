@@ -1,12 +1,12 @@
 .destination-card {
     position: relative;
-    width: 240px;
-    height: 300px;
+    display: block;
+    width: var(--card-w, 240px);
+    height: var(--card-h, 300px);
     border-radius: 22px;
     overflow: hidden;
-    margin-top: 15px;
 
-    background-color: var(--color-gold);
+    background-color: var(--color-navy);
     background-image: linear-gradient(180deg, #181c26 0%, #0e1117 100%);
 
     color: #f5f7fa;
@@ -15,6 +15,8 @@
     inset 0 1px 0 rgba(255, 255, 255, 0.2),
     0 12px 28px rgba(0, 0, 0, 0.45);
     cursor: pointer;
+    user-select: none;
+    -webkit-user-select: none;
     transition: border-color 180ms ease, box-shadow 180ms ease, transform 180ms ease;
 
     text-align: left;
@@ -61,10 +63,10 @@
     z-index: 1;
     pointer-events: none;
     background: linear-gradient(
-    180deg,
-    rgba(7, 17, 31, 0) 0%,
-    rgba(7, 17, 31, 0.42) 38%,
-    rgba(7, 17, 31, 0.94) 100%
+        180deg,
+        rgba(7, 17, 31, 0) 38%,
+        rgba(7, 17, 31, 0.42) 62%,
+        rgba(7, 17, 31, 0.94) 100%
     );
 }
 
@@ -74,14 +76,24 @@
     bottom: 0;
     z-index: 2;
     padding: 24px 18px 20px;
+    pointer-events: none;
+}
+
+.destination-card-info::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
     background: linear-gradient(
         to top,
-        rgba(7, 17, 31, 0.75),
-        rgba(7, 17, 31, 0.25)
+        rgba(7, 17, 31, 0.75) 0%,
+        rgba(7, 17, 31, 0.25) 68%,
+        transparent 100%
     );
     backdrop-filter: blur(10px);
     -webkit-backdrop-filter: blur(10px);
-    pointer-events: none;
+    mask-image: linear-gradient(to top, black 72%, transparent 100%);
+    -webkit-mask-image: linear-gradient(to top, black 72%, transparent 100%);
 }
 
 .destination-card-heading {
@@ -99,7 +111,7 @@
 
 .destination-card-name {
     font-family: Georgia, "Times New Roman", serif;
-    font-size: 1.125rem;
+    font-size: clamp(19px, 1.5vw, 23px);
     font-weight: 600;
     line-height: 1.25;
     color: #f5f7fa;
@@ -120,4 +132,11 @@
     white-space: nowrap;
     overflow: hidden;
     text-overflow: ellipsis;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .destination-card,
+    .destination-card-image {
+        transition: none;
+    }
 }

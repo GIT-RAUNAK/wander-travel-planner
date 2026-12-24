@@ -16,6 +16,8 @@ const ExploreSearch = () => {
     if (event.key === "Enter") {
       handleSearch();
     }
+
+    setSearchQuery("")
   };
 
   return (
