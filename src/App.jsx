@@ -2,7 +2,7 @@ import Explore from "./pages/Explore";
 import Home from "./pages/Home";
 
 function App() {
-    return <Home />;
+    return <Explore />;
 }
 
 export default App;
